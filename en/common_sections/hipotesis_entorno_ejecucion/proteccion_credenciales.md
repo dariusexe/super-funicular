@@ -1,0 +1,1 @@
+**Credential protection:** All credentials, especially those of the administrator, must be properly protected by the organisation using the product.

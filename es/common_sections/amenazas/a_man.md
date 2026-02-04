@@ -1,0 +1,1 @@
+**A.MAN Manipulación previa al arranque**: Un atacante puede obtener un acceso no autorizado al TOE por medio de un arranque del mismo a través de un firmware/software alterado que comprometa la integridad del producto. Esta amenaza afecta a los activos *AC.PSS*, *AC.PSC* y *AC.Comunicaciones*.

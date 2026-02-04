@@ -1,0 +1,1 @@
+**A.RED Acceso no autorizado a recursos de la red**: Un atacante puede obtener un acceso no autorizado a los recursos de la red corporativa llevando a cabo un bypass de las políticas de control de acceso definidas por el TOE. Esta amenaza afecta al activo *AC.Red*.

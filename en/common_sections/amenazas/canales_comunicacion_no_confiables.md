@@ -1,0 +1,1 @@
+**Unreliable communication channels.** An attacker could compromise critical network traffic due to the use of inadequate protocols or poor key management (e.g. man-in-the-middle attacks, replay attacks) or the use of weak end-to-end authentication.

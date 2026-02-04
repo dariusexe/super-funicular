@@ -1,0 +1,3 @@
+**Publicación de actualizaciones**: Las actualizaciones de firmware/software serán publicadas junto a su hash de identificación unívoco en el repositorio oficial del fabricante, considerando dicha información como confiable.
+
+> <u>Nota de aplicación</u>: Esta hipótesis se considerará aplicable únicamente en los casos en los que el producto use hashes publicados para comprobar la autenticidad de los paquetes de actualización.

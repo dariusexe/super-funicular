@@ -1,0 +1,1 @@
+**REQ. 2** If the product is not certified against any of the above profiles, the security statement shall contain at least the SFRs (*Security Functional Requirements*) of the *Collaborative Protection Profile for Network Devices*. Version 2.2e with an EAL (*Evaluation Assurance Level*) of **EAL2 or higher**.

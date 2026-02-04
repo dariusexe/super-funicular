@@ -1,0 +1,1 @@
+**Actividad no detectada.** Un atacante consigue acceder, cambiar o modificar la funcionalidad de seguridad del dispositivo sin que esto sea apreciado por el administrador.

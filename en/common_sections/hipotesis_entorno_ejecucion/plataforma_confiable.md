@@ -1,0 +1,1 @@
+**Reliable platform:** If the product is software, it will run on a reliable platform, including the operating system or any execution environment provided by the platform.

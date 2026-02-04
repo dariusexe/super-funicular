@@ -1,0 +1,1 @@
+**Physical protection:** The product must be physically protected by its operating environment and not subject to physical attacks that could compromise its security or interfere with its proper operation. If the product is software, this applies to the physical platform on which the product runs.

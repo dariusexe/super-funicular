@@ -1,0 +1,1 @@
+**Compromise of user data and credentials.** An attacker manages to compromise the device's credentials and access and/or modify user data and/or credentials.

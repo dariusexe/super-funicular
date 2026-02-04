@@ -1,0 +1,1 @@
+**Security functionality failure.** A component of the device could fail during start-up or operation, compromising the security functionality of the device and exposing it to attacks.

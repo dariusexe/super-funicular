@@ -1,0 +1,1 @@
+AC.PSC. Credentials, private keys, and [assignment: list of data defined by the manufacturer] stored that must be protected in terms of confidentiality and integrity.

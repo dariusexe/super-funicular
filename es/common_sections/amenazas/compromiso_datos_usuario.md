@@ -1,0 +1,1 @@
+**Compromiso de datos de usuario y credenciales.** Un atacante consigue comprometer los las credenciales del dispositivo y acceder y/o modificar los datos de usuario y/o las credenciales de éstos.

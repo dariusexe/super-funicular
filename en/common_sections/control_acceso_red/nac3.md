@@ -1,0 +1,1 @@
+**NAC.3** The product shall apply default deny policies and notify the administrator in the event of a malfunction being detected.

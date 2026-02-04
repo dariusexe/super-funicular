@@ -1,0 +1,66 @@
+<style>
+    .header {
+        width: 100%;
+        display: table;
+    }
+
+    .hd-circles,
+    .hd-block,
+    .hd-title {
+        display: table-cell;
+        vertical-align: bottom;
+    }
+
+    .hd-circles {
+        width: 60px;
+        padding-bottom: 10px;
+        padding-left: 40px;
+        white-space: nowrap;
+    }
+
+    .hd-circle {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin-right: 6px;
+        background-color: #4e83bf;
+        border-radius: 50%;
+    }
+
+    .hd-block {
+        background-color: #4e83bf;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+        line-height: 1.2;
+        text-align: center;
+        padding: 60px 12px 10px 12px;
+        white-space: nowrap;
+    }
+
+    .hd-title {
+        color: #4e83bf;
+        font-size: 12px;
+        font-weight: bold;
+        padding-bottom: 10px;
+        text-align: left;
+        padding-left: 10px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        hyphens: auto;
+    }
+</style>
+
+<div class="header" lang="es">
+    <div class="hd-circles">
+        <span class="hd-circle"></span>
+        <span class="hd-circle"></span>
+        <span class="hd-circle"></span>
+    </div>
+    <div class="hd-block">CCN-STIC-140</div>
+    <div class="hd-title">
+        {{ title_head }}
+        <span> - Anexo <span class="text-uppercase">{{ id }}</span/>: {{ title }}</span>
+    </div>
+</div>

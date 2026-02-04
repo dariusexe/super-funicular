@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<head>
+    <title>{{ id }} - {{ title_head }}</title>
+    <style>
+        $highlighting-css$
+    </style>
+</head>
+
+<body>
+
+    <!-- Header/Footer -->
+    <div class="header-include">{% include "en/templates/header_pdf.html" %}</div>
+    <div class="footer-include">{% include "en/templates/footer_pdf.html" %}</div>
+
+    <!-- Front page -->
+    <div style="page: first">
+        {% include "es/templates/portada.html" %}
+    </div>
+
+    <!-- Front page 2 -->
+    {% include "es/templates/portada2.html" %}
+
+    <!-- Changelog -->
+    <div style="page: no-header-footer;" class="page-break mx-60">
+        {% include "es/templates/changelog.html" %}
+    </div>
+
+    <div class="page-break mx-60 toc">
+        $toc$
+    </div>
+
+    <div class="page-break mx-60">
+        $body$
+    </div>
+</body>
+
+</html>

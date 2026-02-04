@@ -1,0 +1,1 @@
+**System update compromise.** An attacker manages to compromise the system update and modify the firmware or software, thereby compromising the security of the device.

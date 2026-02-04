@@ -1,0 +1,1 @@
+**A.MITM Man-in-the-Middle Attack:** An attacker can intercept and modify communications between two authorised entities, compromising the confidentiality, integrity and authenticity of the data transmitted. This threat affects the *AC.PSS*, *AC.PSC* and *AC.Communications* assets.

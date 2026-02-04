@@ -1,0 +1,1 @@
+**A.ACT Actualización maliciosa**: Un atacante puede obtener un acceso no autorizado al TOE por medio de una actualización maliciosa que comprometa la integridad y autenticidad del producto. Esta amenaza afecta a los activos *AC.PSS*, *AC.PSC* y *AC.Comunicaciones*.

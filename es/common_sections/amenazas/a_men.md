@@ -1,0 +1,1 @@
+**A.MEM Ataque *Buffer Overflow*:** Un atacante puede explotar vulnerabilidades de gestión de memoria para inyectar y ejecutar código malicioso dentro del espacio de memoria del producto. Esta amenaza afecta a los activos *AC.PSS*, *AC.PSC* y *AC.Comunicaciones*.

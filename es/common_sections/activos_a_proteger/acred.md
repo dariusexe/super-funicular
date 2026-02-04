@@ -1,0 +1,1 @@
+**AC.Red**. Recursos de la red corporativa (servicios, aplicaciones, sistemas de ficheros, etc.) a los que las entidades tratarán de acceder, que deben ser protegidos en Confidencialidad e Integridad.

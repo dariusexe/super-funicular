@@ -1,0 +1,1 @@
+**P.UPDATE. Secure update and implementation policy.** It must be ensured that product updates are carried out following a secure implementation.

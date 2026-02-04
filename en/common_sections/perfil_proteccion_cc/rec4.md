@@ -1,0 +1,1 @@
+**REQ. 4.** If the product uses cryptographic algorithms and functions, it must support the use of those accepted for the HIGH category of the ENS according to the CCN-STIC-807 guide, as well as provide configuration capabilities that allow the exclusive use of these algorithms to be enforced.

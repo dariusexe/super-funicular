@@ -1,0 +1,1 @@
+**AC.PSS**: Datos de configuración, registros auditoría y [**asignación**: *listado de datos definidos por el fabricante*], que deben ser protegidos en Integridad.

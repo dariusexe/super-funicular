@@ -1,0 +1,1 @@
+**REQ. 5.** The product must support the use of key lengths that provide strength equivalent to 128 bits or greater.

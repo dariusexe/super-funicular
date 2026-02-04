@@ -1,0 +1,1 @@
+**NAC.1** The product will apply user-defined access control policies. These policies will define access permissions for users/user roles that perform certain operations (creation, reading, modification, execution, etc.) on objects (programmes, files, configurations, URLs, etc.) and certain additional conditional parameters. (These must be described in the Security Statement).

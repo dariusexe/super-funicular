@@ -1,0 +1,1 @@
+**NAC.2** El producto aplicará las últimas políticas configuradas cuando se restaure su funcionamiento después de algún problema en su funcionamiento.

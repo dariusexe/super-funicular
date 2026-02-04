@@ -1,0 +1,1 @@
+**Acceso no autorizado de administrador.** Un atacante consigue acceso de administrador haciéndose pasar por él, mediante ataques man in the middle, o accediendo a sesiones de administración abiertas. Este acceso no autorizado permite acciones maliciosas que comprometen la funcionalidad de seguridad al dispositivo y de la red en la que se encuentra instalado.

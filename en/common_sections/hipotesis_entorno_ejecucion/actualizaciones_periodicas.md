@@ -1,0 +1,1 @@
+**Regular updates:** The product's *firmware/software* is updated as updates become available to fix known vulnerabilities.

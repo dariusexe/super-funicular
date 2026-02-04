@@ -1,0 +1,1 @@
+**Weak cryptography.** An attacker could exploit weak cryptographic algorithms or develop brute force attacks against the key space. Weak algorithms or inadequate key sizes could allow attackers to access the device and read, control, or manipulate the system's assets. 

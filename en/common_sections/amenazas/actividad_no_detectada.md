@@ -1,0 +1,1 @@
+**Undetected activity.** An attacker manages to access, change, or modify the security functionality of the device without this being noticed by the administrator.

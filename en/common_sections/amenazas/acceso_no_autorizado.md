@@ -1,0 +1,1 @@
+**Unauthorised administrator access.** An attacker gains administrator access by impersonating the administrator, using man-in-the-middle attacks, or accessing open administration sessions. This unauthorised access allows malicious actions that compromise the security functionality of the device and the network on which it is installed.

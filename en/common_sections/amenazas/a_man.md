@@ -1,0 +1,1 @@
+**A.MAN Pre-boot manipulation:** An attacker may attempt to boot the TOE with altered firmware/software that compromises the product's functionality. This threat affects the *AC.PSS*, *AC.PSC* and *AC.Communications* assets.

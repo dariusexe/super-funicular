@@ -1,0 +1,278 @@
+body {
+    font-family: Calibri;
+    margin: 0px;
+}
+
+h1,
+h2,
+h3 {
+    color: #4e83bf;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+ul {
+    list-style-type: disc;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+}
+
+img {
+    width: 80%;
+    padding-left: 10%;
+}
+
+hr {
+    width: 30%;
+    margin-left: 0px;
+    margin-top: 30px;
+    border: none;
+    height: 1px;
+    color: black;
+    background-color: black;
+}
+
+.footnote,
+.footnote-ref {
+    font-size: 10px;
+}
+
+.footnote>ol>li>p {
+    font-size: 13px;
+}
+
+.footnote>ol {
+    padding-left: 10px;
+}
+
+.page-break {
+    page-break-before: always;
+}
+
+.mx-60 {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+
+.header-include {
+    position: running(header);
+}
+
+.footer-include {
+    position: running(footer);
+}
+
+.page-number::before {
+    content: counter(page);
+}
+
+.total-pages::before {
+    content: counter(pages);
+}
+
+@page: first {
+    size: A4;
+    margin: 0px;
+    padding: 0px;
+
+    @top-left {
+        content: none;
+    }
+
+    @bottom-left {
+        content: none;
+    }
+
+    counter-reset: page 0;
+}
+
+@page {
+    size: A4;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding: 50px 25px;
+
+    @top-left {
+        content: element(header);
+    }
+
+    @bottom-left {
+        content: element(footer);
+    }
+}
+
+
+.toc {
+    page-break-after: always;
+}
+
+.toc li a {
+    color: black;
+    list-style-type: none;
+    text-transform: uppercase;
+}
+
+.toc li {
+    list-style-type: none;
+}
+
+.toc>ul>li>a {
+    font-weight: bold;
+}
+
+.toc ul {
+    padding-left: 7px;
+}
+
+.toc a::after {
+    content: leader('.') target-counter(attr(href), page);
+}
+
+
+html[lang="es"] .toc::before {
+    content: "ÍNDICE";
+}
+
+html[lang="en"] .toc::before {
+    content: "TABLE OF CONTENTS";
+}
+
+.toc::before {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+}
+
+table {
+    border: 1px solid black;
+    table-layout: auto;
+    border-collapse: collapse;
+    border-spacing: 1px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th {
+    min-width: 30px;
+    background-color: #194e7a;
+    border: 1px solid black;
+    color: white;
+    padding: 2px 6px;
+    font-weight: bold;
+    word-break: normal;
+    overflow-wrap: break-word;
+    white-space: normal;
+    hyphens: auto;
+}
+
+td {
+    min-width: 30px;
+    border: 1px solid black;
+    padding: 2px 6px;
+    font-size: 15px;
+    word-break: normal;
+    overflow-wrap: break-word;
+    white-space: normal;
+    hyphens: auto;
+}
+
+.description-center {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+blockquote {
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: #dfeaf7;
+    padding: 5px 10px 0px 10px;
+}
+
+.lp-container {
+    width: 100%;
+    min-width: 800px;
+    display: table;
+    table-layout: fixed;
+}
+
+.lp-row {
+    display: table-cell;
+    vertical-align: bottom;
+    width: 50%;
+    padding: 0px 0px;
+}
+
+.lp-img-publicacion {
+    width: 70px;
+}
+
+.lp-img-ministerio {
+    width: 200px;
+}
+
+
+table.no-style,
+table.no-style th,
+table.no-style td {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    color: inherit !important;
+    text-align: left;
+}
+
+table.no-style {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+table.no-style th {
+    text-align: left;
+    padding-right: 1.0em;
+    font-weight: bold;
+}
+
+table.no-style td {
+    vertical-align: top;
+    font-style: italic;
+    padding: 0px 20px;
+    background-color: blue
+}
+
+.w-full {
+    width: 100%;
+}
+
+.title-changelog {
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+}

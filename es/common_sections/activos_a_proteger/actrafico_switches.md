@@ -1,0 +1,1 @@
+**AC.Trafico**: Tráfico entrante y saliente de la red segmentada conmutado a través del producto, que debe ser protegido en Confidencialidad.

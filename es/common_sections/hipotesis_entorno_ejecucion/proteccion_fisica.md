@@ -1,0 +1,1 @@
+**Protección física**: El producto debe estar protegido físicamente por su entorno operacional, y no sujeto a ataques físicos que puedan comprometer su seguridad o interferir en su correcta operación. En caso de que el producto sea software, esta hipótesis aplica a la plataforma física sobre la que se ejecuta el producto.

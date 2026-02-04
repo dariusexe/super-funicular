@@ -1,0 +1,1 @@
+**NAC.2** The product will apply the latest configured policies when it resumes operation after a malfunction.

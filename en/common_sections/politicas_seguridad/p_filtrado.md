@@ -1,0 +1,1 @@
+**P.FILTERING. Packet filtering policy:** It must be ensured that the product performs correct packet filtering in accordance with the packet filtering rules defined by authorised users.

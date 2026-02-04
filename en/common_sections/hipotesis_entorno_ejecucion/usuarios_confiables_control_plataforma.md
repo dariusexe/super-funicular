@@ -1,0 +1,1 @@
+**Trusted users under the control of the platform:** In the case of software products, users with privileges on the platform must be properly trained and free from any malicious intent or conflict of interest within their respective domain of use that could alter or compromise the integrity of the product.

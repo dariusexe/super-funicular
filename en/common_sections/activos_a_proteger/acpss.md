@@ -1,0 +1,1 @@
+AC.PSS. Configuration data, audit logs, and [assignment: list of data defined by the manufacturer], which must be protected in Integrity.

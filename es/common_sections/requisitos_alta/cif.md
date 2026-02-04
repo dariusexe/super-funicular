@@ -1,0 +1,1 @@
+**CIF.1A** El TOE debe permitir exclusivamente el empleo de mecanismos criptográficos: [**asignación**: *listado de mecanismos*] autorizados por el CCN para para Categoría ALTA del ENS, de acuerdo con el nivel de amenaza establecido.

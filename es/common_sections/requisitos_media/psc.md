@@ -1,0 +1,1 @@
+**PSC.1** El TOE debe almacenar las [**selección múltiple**: *credenciales; claves privadas; [**asignación**: otros parámetros de seguridad críticos definidos en el activo AC.PSC]*] utilizando mecanismos criptográficos que cumplan con **CIF.1**.

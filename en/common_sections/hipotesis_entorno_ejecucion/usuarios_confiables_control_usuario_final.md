@@ -1,0 +1,1 @@
+**Trusted users under the control of the end user:** Privileged users must be properly trained and free from any malicious intent or conflict of interest within their respective domain of use that could alter or compromise the integrity of the product.

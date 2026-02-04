@@ -1,0 +1,1 @@
+**P.PRIVILEGE. Least privilege policy.** The application of the least privilege principle must be ensured to prevent unauthorised access or improper modifications.

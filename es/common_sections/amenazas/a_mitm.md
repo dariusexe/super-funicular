@@ -1,0 +1,1 @@
+**A.MITM Ataque *Man In The Middle***: Un atacante puede interceptar y modificar la comunicación entre dos entidades autorizadas comprometiendo la confidencialidad, integridad y autenticidad de los datos transmitidos. Esta amenaza afecta a los activos *AC.PSS*, *AC.PSC* y *AC.Comunicaciones*.

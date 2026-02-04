@@ -1,0 +1,1 @@
+**REQ. 3** SFR FMT_MOF.1/AdminAct and FMT_MTD.1/AdminAct shall be mandatory.

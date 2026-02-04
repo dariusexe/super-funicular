@@ -1,0 +1,1 @@
+**A.FW Bypass de filtrado**: Un atacante puede llevar a cabo un bypass de las políticas de filtrado de tráfico definidas en la organización, llevando a cabo comunicaciones no autorizadas con entidades internas/externas. Esta amenaza afecta al activo *AC.Trafico*.

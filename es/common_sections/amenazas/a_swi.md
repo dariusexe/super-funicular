@@ -1,0 +1,1 @@
+**A.SWI Bypass de segmentación**: Un atacante puede llevar a cabo un *bypass* de la segmentación por VLANs definida, llevando a cabo comunicaciones no autorizadas entre dichas redes. Esta amenaza afecta al activo *AC.Trafico*.

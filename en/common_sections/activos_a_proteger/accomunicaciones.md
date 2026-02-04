@@ -1,0 +1,1 @@
+AC.Communications. Product communications established between authorised entities, which must be protected in terms of confidentiality, integrity and authenticity.

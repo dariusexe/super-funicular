@@ -1,0 +1,1 @@
+**Canales de comunicación no confiables.** Un atacante podría comprometer tráfico de red crítico debido al uso de protocolos inadecuados o mala gestión de claves (p. ej. Ataques *man in the middle*, ataques de repetición) o que usan autenticación débil extremo a extremo.

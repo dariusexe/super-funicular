@@ -1,0 +1,1 @@
+**ADM.1** El TOE debe definir el rol [**asignación**: *nombre del rol o roles de administrador*] como rol de administrador, y el rol [**asignación**: *nombre del rol o roles no administrativos*] como rol no administrativo para los usuarios de las interfaces de gestión. Además, el TOE debe ser capaz de asociar uno o más roles a estos usuarios.

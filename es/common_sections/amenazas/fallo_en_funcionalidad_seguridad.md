@@ -1,0 +1,1 @@
+**Fallo en la funcionalidad de seguridad.** Un componente del dispositivo podría fallar durante el arranque o la operación del equipo y comprometer la funcionalidad de seguridad de éste exponiéndolo a ataques.

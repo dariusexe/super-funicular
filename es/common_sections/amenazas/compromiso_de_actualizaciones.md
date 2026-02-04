@@ -1,0 +1,1 @@
+**Compromiso de las actualizaciones del sistema.** Un atacante consigue comprometer la actualización del sistema y modificar el firmware o software, de manera que se comprometa la seguridad del dispositivo.

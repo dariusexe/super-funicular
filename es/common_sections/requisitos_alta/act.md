@@ -1,0 +1,1 @@
+**ACT.2A** El TOE debe utilizar mecanismos de firma digital que estén autorizados por el CCN para autenticar las actualizaciones *firmware/software* antes de instalarlas.

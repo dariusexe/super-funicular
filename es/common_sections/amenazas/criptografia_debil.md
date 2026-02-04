@@ -1,0 +1,1 @@
+**Criptografía débil.** Un atacante podría explotar algoritmos criptográficos débiles o desarrollar ataques de fuerza bruta contra el espacio de claves. Algoritmos débiles o tamaños de clave inadecuados podrían permitir a los atacantes acceder al dispositivo y leer, controlar o manipular los activos del sistema. 

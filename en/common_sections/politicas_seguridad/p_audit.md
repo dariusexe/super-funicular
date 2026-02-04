@@ -1,0 +1,1 @@
+**P.AUDIT. Audit policy:** It must be ensured that the product follows an appropriate audit policy and maintains records correctly, ensuring their integrity and with a reliable timestamp.

@@ -1,0 +1,23 @@
+<p class="title-changelog">History of changes made</p>
+
+<table class="w-full">
+    <thead>
+        <tr>
+            <th>Version</th>
+            <th>Date</th>
+            <th>Change made</th>
+            <th>Author</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for change in changelog %}
+            <tr>
+                <td>{{ change.version }}</td>
+                <td>{{ change.date }}</td>
+                <td>{{ change.message }}</td>
+                <td>{{ change.author }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>

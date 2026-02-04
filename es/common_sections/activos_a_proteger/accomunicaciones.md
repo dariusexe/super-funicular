@@ -1,0 +1,3 @@
+**AC.Comunicaciones**: Comunicaciones del producto, establecidas entre entidades autorizadas, que deben ser protegidas en Confidencialidad, Integridad y Autenticidad.
+
+> <u>Nota de aplicación</u>: las entidades autorizadas hacen referencia a componentes del TOE, componentes del entorno operacional y usuarios (tanto administradores como no administradores) con acceso al TOE como el cliente final del producto.

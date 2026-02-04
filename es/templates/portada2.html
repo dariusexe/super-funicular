@@ -1,0 +1,61 @@
+<div class="container">
+    <div class="row">
+        <!-- URL CCN -->
+        <div class="img-qr">
+            <img src="repository/es/templates/img/qr.png" alt="Imagen QR">
+            <br />
+            <span>Catálogo de Publicaciones de la Administración General del Estado https://cpage.mpr.gob.es</span>
+        </div>
+
+        <!-- Texto Vertical -->
+        <div class="text-vertical">
+            <span>cpage.mpr.gob.es</span>
+        </div>
+    </div>
+
+
+    <div class="row row-logos">
+        <!-- IMG Ministerio -->
+        <div class="img-defensa-pt2">
+            <img src="repository/es/templates/img/ministerio_secretaria.png" alt="Imagen Ministerio">
+            <br />
+            <span>Pº de la Castellana 109, 28046 Madrid<br />Centro Criptológico Nacional, {{ year }}</span>
+            <br /><br />
+            <span>
+                {% if nipo %}NIPO: {{ nipo}} {% endif %}<br />
+                Versión: {{ current_version }}<br />
+                Fecha de Edición: {{ month }} {{ year }}
+            </span>
+        </div>
+
+        <!-- IMG CCN -->
+        <div class="img-ccn-pt2">
+            <!-- <img src="repository/templates/img/logo_ccn.png" alt="Imagen CCN"> -->
+        </div>
+
+        <!-- Texto CCN -->
+        <div class="text-ccn-pt2">
+            <!-- <span>CENTRO CRIPTOLOGICO NACIONAL</span>
+            <br />
+            <span>cn=CENTRO CRIPTOLOGICO NACIONAL,</span>
+            <br />
+            <span>2.5.4.97=VATES-S2800155J, ou=CENTRO</span>
+            <br />
+            <span>CRIPTOLOGICO NACIONAL, o=CENTRO</span>
+            <br />
+            <span>CRIPTOLOGICO NACIONAL, c=ES</span>
+            <br />
+            <span>2023.03.01 11:10:03 +01'00'</span> -->
+        </div>
+    </div>
+
+    <div class="row text-final">
+        <strong>LIMITACIÓN DE RESPONSABILIDAD</strong>
+        <br />
+        El presente documento se proporciona de acuerdo con los términos en él recogidos, rechazando expresamente cualquier tipo de garantía implícita que se pueda encontrar relacionada. En ningún caso, el Centro Criptológico Nacional puede ser considerado responsable del daño directo, indirecto, fortuito o extraordinario derivado de la utilización de la información y software que se indican incluso cuando se advierta de tal posibilidad.
+        <br /><br />
+        <strong>AVISO LEGAL</strong>
+        <br />
+        Quedan rigurosamente prohibidas, sin la autorización escrita del Centro Criptológico Nacional, bajo las sanciones establecidas en las leyes, la reproducción parcial o total de este documento por cualquier medio o procedimiento, comprendidos la reprografía y el tratamiento informático, y la distribución de ejemplares del mismo mediante alquiler o préstamo públicos.
+    </div>
+</div>

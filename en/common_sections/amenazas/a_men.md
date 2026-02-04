@@ -1,0 +1,1 @@
+**A.MEM Buffer Overflow Attack:** An attacker can exploit memory management vulnerabilities to inject and execute malicious code within the product's memory space. This threat affects *AC.PSS*, *AC.PSC*, and *AC.Communications* assets.

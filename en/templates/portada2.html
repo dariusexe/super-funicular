@@ -1,0 +1,60 @@
+<div class="container">
+    <div class="row">
+        <!-- URL CCN -->
+        <div class="img-qr">
+            <img src="repository/en/templates/img/qr.png" alt="Imagen QR">
+            <br />
+            <span>Catalog of Publications of the General State Administration https://cpage.mpr.gob.es</span>
+        </div>
+
+        <!-- Texto Vertical -->
+        <div class="text-vertical">
+            <span>cpage.mpr.gob.es</span>
+        </div>
+    </div>
+
+
+    <div class="row row-logos">
+        <!-- IMG Ministerio -->
+        <div class="img-defensa-pt2">
+            <img src="repository/en/templates/img/ministerio_secretaria.png" alt="Imagen Ministerio">
+            <br />
+            <span>Pº de la Castellana 109, 28046 Madrid<br />Centro Criptológico Nacional, {{ year }}</span>
+            <br /><br />
+            <span>
+                {% if nipo %}NIPO: {{ nipo}}.{% endif %} v{{ current_version }}<br />
+                Date of Publication: {{ month }} {{ year }}
+            </span>
+        </div>
+
+        <!-- IMG CCN -->
+        <div class="img-ccn-pt2">
+            <!-- <img src="repository/templates/img/logo_ccn.png" alt="Imagen CCN"> -->
+        </div>
+
+        <!-- Texto CCN -->
+        <div class="text-ccn-pt2">
+            <!-- <span>CENTRO CRIPTOLOGICO NACIONAL</span>
+            <br />
+            <span>cn=CENTRO CRIPTOLOGICO NACIONAL,</span>
+            <br />
+            <span>2.5.4.97=VATES-S2800155J, ou=CENTRO</span>
+            <br />
+            <span>CRIPTOLOGICO NACIONAL, o=CENTRO</span>
+            <br />
+            <span>CRIPTOLOGICO NACIONAL, c=ES</span>
+            <br />
+            <span>2023.03.01 11:10:03 +01'00'</span> -->
+        </div>
+    </div>
+
+    <div class="row text-final">
+        <strong>LIMITATION OF LIABILITY</strong>
+        <br />
+        This document is provided in accordance with the terms set forth herein, expressly rejecting any type of implied warranty that may be related. Under no circumstances shall the National Cryptology Center be held liable for any direct, indirect, incidental, or extraordinary damage arising from the use of the information and software indicated herein, even when warned of such a possibility.
+        <br /><br />
+        <strong>LEGAL NOTICE</strong>
+        <br />
+        Without the written authorization of the National Cryptology Center, the partial or total reproduction of this document by any means or procedure, including reprography and computer processing, and the distribution of copies thereof by public rental or loan, are strictly prohibited under the penalties established by law.
+    </div>
+</div>

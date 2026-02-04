@@ -1,0 +1,23 @@
+{
+    "title": "Firewall",
+    "id": "d3",
+    "title_head": "STIC Product Taxonomy - Annex D.3: Firewalls",
+    "current_version": "1.0.0",
+    "nipo": "",
+    "family_name": "Firewall",
+    "ens_level": " for Medium and High Categories",
+    "acronyms": [
+        "CC",
+        "CCDB",
+        "CCN",
+        "CPSTIC",
+        "EAL",
+        "ENS",
+        "IP",
+        "ISP",
+        "NIAP",
+        "OSI",
+        "RFS",
+        "SFR"
+    ]
+}

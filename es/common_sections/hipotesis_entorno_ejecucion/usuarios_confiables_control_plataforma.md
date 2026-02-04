@@ -1,0 +1,3 @@
+**Usuarios confiables bajo el control de la plataforma**: Los usuarios con privilegios en la plataforma deben estar debidamente capacitados y carecer de cualquier intención maliciosa o conflicto de intereses dentro de su respectivo dominio de uso que puedan alterar o comprometer la integridad del producto.
+
+> <u>Nota de aplicación</u>: Esta hipótesis se considerará aplicable únicamente en los casos en los que el producto sea proporcionado como un software a instalar sobre un dispositivo de usuario final.

@@ -1,0 +1,174 @@
+.div-logo-ccn {
+    width: 100%;
+    text-align: right;
+    margin-top: 45px;
+}
+
+.div-logo-ccn>img {
+    width: 180px;
+    margin-right: 80px;
+}
+
+
+.titulo1 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 100%;
+    text-align: right;
+}
+
+.titulo1>span {
+    display: inline-block;
+    width: 50%;
+    font-weight: bold;
+    vertical-align: top;
+    text-align: right;
+    font-size: 30px;
+    padding-right: 50px;
+    color: #183464;
+}
+
+
+.titulo2 {
+    width: 100%;
+    margin-top: 50px;
+    background-color: #a8caea;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+    color: #183464;
+    box-sizing: border-box;
+}
+
+
+.div-logo-cpstic {
+    width: 100%;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.div-logo-cpstic>img {
+    width: 80%;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.fecha {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: right;
+}
+
+.fecha>span {
+    display: inline-block;
+    width: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    vertical-align: top;
+    text-align: right;
+    padding-right: 50px;
+    color: #183464;
+}
+
+
+.div-logo-ministerio {
+    width: 100%;
+    text-align: center;
+}
+
+.div-logo-ministerio>img {
+    width: 85px;
+}
+
+
+/** PORTADA 2 **/
+.container {
+    padding: 0px 30px;
+}
+
+.row {
+    width: 100%;
+    min-width: 800px;
+    display: table;
+    table-layout: fixed;
+}
+
+.img-qr {
+    display: table-cell;
+    vertical-align: bottom;
+    width: 70%;
+    padding: 0px 0px;
+}
+
+.img-qr>img {
+    width: 70px;
+    padding: 15px 0px;
+}
+
+.img-qr>span {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.text-vertical {
+    display: table-cell;
+    vertical-align: middle;
+    width: 20%;
+    height: 300px;
+}
+
+.text-vertical> span {
+    transform: rotate(-90deg);
+    font-size: 35px;
+    color: #c7c4c4;
+    display: inline-block;
+    margin-left: -50px;
+}
+
+
+.img-defensa-pt2, .img-ccn-pt2, .text-ccn-pt2 {
+    display: table-cell;
+    vertical-align: top;
+    width: 33%;
+}
+
+.text-ccn-pt2>span {
+    font-size: 10px;
+    line-height: 0.2;
+}
+
+.img-defensa-pt2 >img {
+    width: 200px;
+    border: 1px gray solid;
+    padding: 0px;
+    margin: 0px;
+}
+.img-defensa-pt2 {
+    font-size: 13px;
+}
+
+.img-ccn-pt2 >img {
+    width: 170px;
+}
+
+.text-ccn-pt2{
+    font-size: 11px;
+    text-align: left !important;
+}
+
+.row-logos{
+    margin-top: 200px;
+    margin-bottom: 20px;
+}
+
+.text-final {
+    font-size: 14px;
+    text-align: justify;
+}
+
+.text-uppercase {
+    text-transform: uppercase;
+}
