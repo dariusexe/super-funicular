@@ -10,7 +10,7 @@ En este contexto, las funciones básicas de seguridad que proporcionan los dispo
 
 `b)` Gestionar el acceso a los recursos de la red en base a permisos o roles.
 
-Por tanto, este tipo de productos gestionan los siguientes datos:
+Por tanto, este tipo de productos gestionan los siguientes datos:c
 
 `a)` Archivos de configuración que definen las políticas de seguridad.
 
@@ -34,11 +34,8 @@ El proceso de control de acceso a red se divide en varias fases:
 
 La Figura **1** muetra un esquema de la arquitectura del sistema, que podrá ser implementada por un solo producto con múltiples capacidades o por un conjunto de productos.
 
-![Esquema](repository/es/families/control_acceso/a1/img/esquema.jpg)
-
-## 2.3 DElIMITACIÓN DEL ALCANCE DEL DISPOSITIVO {id=2.3}
+![Esquema](repository/es/families/control_acceso/a1/img/esquema.jpg)## 2.3 DElIMITACIÓN DEL ALCANCE DEL DISPOSITIVO {id=2.3}
 
 Este tipo de productos pueden presentarse en distintos formatos: **equipo dedicado o *appliance*** (hardware provisto de firmware y software dedicado), **máquina virtual** (el hipervisor sobre el que corra no formará parte del alcance), **aplicación software** o **SaaS**, con las funcionalidades necesarias para cumplir su finalidad. En caso de ofrecer funcionalidades adicionales a las definidas en la sección [2.1](#2.1), éstas quedan fuera del alcance analizado, debiendo ser evaluadas conforme a los RFS específicos aplicables a tales funcionalidades complementarias.
 
 Adicionalmente, suele ser habitual que en las máquinas y dispositivos a proteger deban contar una **aplicación software** específica que se usará para comunicarse con el servidor NAC *core* con el objetivo de evaluar el cumplimiento del dispositivo final de usuario antes de autorizar o mantener su conexión a la red. En caso de que se requiera una aplicación software específica para garantizar el funcionamiento principal del producto, esta deberá incluirse bajo el alcance de la evaluación.
-
