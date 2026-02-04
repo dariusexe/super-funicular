@@ -1,4 +1,4 @@
-# 1. INTRODUCCIÓN Y OBJETO {id=1}
+# 1. INTRODUCCIÓN Y OBJETO {id=1}d
 
 El presente documento describe los Requisitos Fundamentales de Seguridad (RFS) exigidos a un producto de la familia **{{ family_name }}** para ser incluido en el apartado de Productos Cualificados del Catálogo de Productos y Servicios STIC (CPSTIC), publicado por el CCN.
 
@@ -6,11 +6,11 @@ Estos requisitos representan las capacidades de seguridad mínimas que cualquier
 
 Además, la aplicación de estos criterios permitirá:
 
-* Que se establezcan unas características mínimas de seguridad que sirvan de referencia a los **fabricantes** a la hora de desarrollar nuevos productos STIC.
+- Que se establezcan unas características mínimas de seguridad que sirvan de referencia a los **fabricantes** a la hora de desarrollar nuevos productos STIC.
 
-* Que los **organismos responsables de la adquisición** dispongan de evaluaciones completas, consistentes y técnicamente adecuadas, que permitan contrastar la eficacia y proporcionar información no sesgada acerca de los servicios de seguridad que ofrecen dichos productos.
+- Que los **organismos responsables de la adquisición** dispongan de evaluaciones completas, consistentes y técnicamente adecuadas, que permitan contrastar la eficacia y proporcionar información no sesgada acerca de los servicios de seguridad que ofrecen dichos productos.
 
-* Que los **usuarios finales** posean una guía que facilite el despliegue y garantice el uso apropiado del producto desde el punto de vista de la seguridad.
+- Que los **usuarios finales** posean una guía que facilite el despliegue y garantice el uso apropiado del producto desde el punto de vista de la seguridad.
 
 Por lo tanto, los productos catalogados dentro de la familia **{{ family_name }}** conforme a la taxonomía definida por el Centro Criptológico Nacional, serán susceptibles de ser evaluados usando como referencia este documento.
 
